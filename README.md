@@ -11,3 +11,5 @@
 - **Finding:** Sandwich and Rice meal had the most leftovers, and Friday had far more waste than Monday.
 - **Limits:** Only 2 days in 1 week, so the pattern may not hold.
 - **AI use:** Claude (Anthropic)	Drafting the notebook code and Markdown text, explaining CRISP-DM, a step-by-step guide, and a README draft
+<img width="847" height="432" alt="image" src="https://github.com/user-attachments/assets/3645db81-931f-4525-9474-bd12b2d7f1d0" />
+
