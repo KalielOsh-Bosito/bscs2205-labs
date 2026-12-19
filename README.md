@@ -13,3 +13,6 @@
 - **AI use:** Claude (Anthropic)	Drafting the notebook code and Markdown text, explaining CRISP-DM, a step-by-step guide, and a README draft
 <img width="847" height="432" alt="image" src="https://github.com/user-attachments/assets/3645db81-931f-4525-9474-bd12b2d7f1d0" />
 
+## Lab 3
+
+Lab3_Bosito.ipynb: In this lab I practiced Python basics such as variables, loops, dictionaries, reading and writing files, and debugging code with AI.
